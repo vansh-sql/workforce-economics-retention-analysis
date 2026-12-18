@@ -1,0 +1,78 @@
+job_id,job_title,department_id,grade,band_family,pay_type,exempt,track,level
+1,Chief Executive Officer,1,G11,standard,salaried,TRUE,executive,3
+2,Chief of Staff,1,G8,standard,salaried,TRUE,ic,4
+3,Executive Assistant,1,G4,standard,salaried,TRUE,ic,1
+4,Software Engineer I,2,G4,technology,salaried,TRUE,ic,1
+5,Software Engineer II,2,G5,technology,salaried,TRUE,ic,2
+6,Senior Software Engineer,2,G6,technology,salaried,TRUE,ic,3
+7,Staff Software Engineer,2,G7,technology,salaried,TRUE,ic,4
+8,Engineering Manager,2,G8,technology,salaried,TRUE,manager,5
+9,VP of Engineering,2,G10,technology,salaried,TRUE,head,6
+10,Associate Product Manager,3,G4,technology,salaried,TRUE,ic,1
+11,Product Manager,3,G5,technology,salaried,TRUE,ic,2
+12,Senior Product Manager,3,G6,technology,salaried,TRUE,ic,3
+13,Principal Product Manager,3,G7,technology,salaried,TRUE,ic,4
+14,Group Product Manager,3,G7,technology,salaried,TRUE,manager,5
+15,VP of Product,3,G9,technology,salaried,TRUE,head,6
+16,Data Analyst,4,G4,technology,salaried,TRUE,ic,1
+17,Senior Data Analyst,4,G5,technology,salaried,TRUE,ic,2
+18,Data Scientist,4,G6,technology,salaried,TRUE,ic,3
+19,Staff Data Scientist,4,G7,technology,salaried,TRUE,ic,4
+20,Analytics Manager,4,G7,technology,salaried,TRUE,manager,5
+21,Director of Data,4,G9,technology,salaried,TRUE,head,6
+22,IT Support Specialist,5,G4,technology,salaried,TRUE,ic,1
+23,Systems Administrator,5,G5,technology,salaried,TRUE,ic,2
+24,Senior Systems Engineer,5,G6,technology,salaried,TRUE,ic,3
+25,IT Architect,5,G7,technology,salaried,TRUE,ic,4
+26,IT Manager,5,G7,technology,salaried,TRUE,manager,5
+27,Director of IT,5,G9,technology,salaried,TRUE,head,6
+28,Merchandising Assistant,6,G4,standard,salaried,TRUE,ic,1
+29,Merchandiser,6,G5,standard,salaried,TRUE,ic,2
+30,Senior Merchandiser,6,G6,standard,salaried,TRUE,ic,3
+31,Lead Buyer,6,G7,standard,salaried,TRUE,ic,4
+32,Merchandising Manager,6,G7,standard,salaried,TRUE,manager,5
+33,Director of Merchandising,6,G9,standard,salaried,TRUE,head,6
+34,Marketing Coordinator,7,G4,standard,salaried,TRUE,ic,1
+35,Marketing Specialist,7,G5,standard,salaried,TRUE,ic,2
+36,Senior Marketing Specialist,7,G6,standard,salaried,TRUE,ic,3
+37,Marketing Lead,7,G7,standard,salaried,TRUE,ic,4
+38,Marketing Manager,7,G7,standard,salaried,TRUE,manager,5
+39,VP of Marketing,7,G9,standard,salaried,TRUE,head,6
+40,Sales Development Rep,8,G4,standard,salaried,TRUE,ic,1
+41,Account Executive,8,G5,standard,salaried,TRUE,ic,2
+42,Senior Account Executive,8,G6,standard,salaried,TRUE,ic,3
+43,Principal Account Executive,8,G7,standard,salaried,TRUE,ic,4
+44,Sales Manager,8,G7,standard,salaried,TRUE,manager,5
+45,VP of Sales,8,G9,standard,salaried,TRUE,head,6
+46,Accounting Associate,9,G4,standard,salaried,TRUE,ic,1
+47,Financial Analyst,9,G5,standard,salaried,TRUE,ic,2
+48,Senior Financial Analyst,9,G6,standard,salaried,TRUE,ic,3
+49,Finance Lead,9,G7,standard,salaried,TRUE,ic,4
+50,Finance Manager,9,G7,standard,salaried,TRUE,manager,5
+51,Chief Financial Officer,9,G10,standard,salaried,TRUE,head,6
+52,People Coordinator,10,G4,standard,salaried,TRUE,ic,1
+53,People Partner,10,G5,standard,salaried,TRUE,ic,2
+54,Senior People Partner,10,G6,standard,salaried,TRUE,ic,3
+55,People Lead,10,G7,standard,salaried,TRUE,ic,4
+56,People Manager,10,G7,standard,salaried,TRUE,manager,5
+57,Chief People Officer,10,G9,standard,salaried,TRUE,head,6
+58,Paralegal,11,G4,standard,salaried,TRUE,ic,1
+59,Counsel,11,G5,standard,salaried,TRUE,ic,2
+60,Senior Counsel,11,G6,standard,salaried,TRUE,ic,3
+61,Lead Counsel,11,G7,standard,salaried,TRUE,ic,4
+62,Legal Manager,11,G7,standard,salaried,TRUE,manager,5
+63,General Counsel,11,G9,standard,salaried,TRUE,head,6
+64,Support Agent,12,G1,standard,hourly,FALSE,hourly,1
+65,Support Agent II,12,G2,standard,hourly,FALSE,hourly,2
+66,Support Lead,12,G3,standard,hourly,FALSE,hourly,3
+67,Support Operations Analyst,12,G5,standard,salaried,TRUE,ic,2
+68,Support Team Manager,12,G6,standard,salaried,TRUE,manager,5
+69,Director of Customer Support,12,G9,standard,salaried,TRUE,head,6
+70,Fulfilment Associate,13,G1,standard,hourly,FALSE,hourly,1
+71,Fulfilment Associate II,13,G2,standard,hourly,FALSE,hourly,2
+72,Equipment Operator,13,G2,standard,hourly,FALSE,hourly_alt,2
+73,Fulfilment Lead,13,G3,standard,hourly,FALSE,hourly,3
+74,Inventory Planner,13,G5,standard,salaried,TRUE,ic,2
+75,Shift Manager,13,G6,standard,salaried,TRUE,manager,5
+76,Site Manager,13,G8,standard,salaried,TRUE,site,6
+77,Director of Fulfilment,13,G9,standard,salaried,TRUE,head,7

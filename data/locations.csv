@@ -1,0 +1,7 @@
+location_id,location_name,city,state,location_type
+1,Austin headquarters,Austin,TX,office
+2,Denver office,Denver,CO,office
+3,Reno fulfilment centre,Reno,NV,fulfilment centre
+4,Columbus fulfilment centre,Columbus,OH,fulfilment centre
+5,Tampa support centre,Tampa,FL,support centre
+6,Remote,,,remote

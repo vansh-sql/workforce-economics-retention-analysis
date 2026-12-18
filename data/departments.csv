@@ -1,0 +1,14 @@
+department_id,department_name,band_family
+1,Executive,standard
+2,Engineering,technology
+3,Product,technology
+4,Data,technology
+5,IT,technology
+6,Merchandising,standard
+7,Marketing,standard
+8,Sales,standard
+9,Finance,standard
+10,People,standard
+11,Legal,standard
+12,Customer Support,standard
+13,Fulfilment,standard
